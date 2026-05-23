@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Paleta RetrôPixel -->
+
+    <!-- Laranja principal -->
+    <color name="retro_orange">#E8824A</color>
+    <!-- Bege fundo -->
+    <color name="retro_beige">#F5E6C8</color>
+    <!-- Rosa pastel -->
+    <color name="retro_pink">#F2A7BB</color>
+    <!-- Marrom escuro (texto) -->
+    <color name="retro_dark">#3D2B1F</color>
+    <!-- Bege claro (superfícies) -->
+    <color name="retro_surface">#FDF3E3</color>
+
+</resources>
